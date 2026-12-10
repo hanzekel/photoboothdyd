@@ -1,0 +1,20 @@
+{
+  "name": "DYD 2026 4R Double Strip (3 Shots)",
+  "author": "MOFCY DYD 2026",
+  "aspect_ratio": "3:2",
+  "width": "1200",
+  "height": "1800",
+  "background_color": "#FFFFFF",
+  "apply_frame": "once",
+  "frame": "private/images/frames/2x3-dyd2026-frame.png",
+  "text_custom_style": false,
+  "text_disabled": true,
+  "layout": [
+    ["110", "247", "380", "273", "0"],
+    ["110", "637", "380", "271", "0"],
+    ["110", "1027", "380", "273", "0"],
+    ["710", "247", "380", "273", "0"],
+    ["710", "637", "380", "271", "0"],
+    ["710", "1027", "380", "273", "0"]
+  ]
+}

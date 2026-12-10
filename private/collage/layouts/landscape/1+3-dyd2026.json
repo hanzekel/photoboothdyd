@@ -1,0 +1,18 @@
+{
+  "name": "DYD 2026 4R Collage (1+3 Shots)",
+  "author": "MOFCY DYD 2026",
+  "aspect_ratio": "3:2",
+  "width": "1800",
+  "height": "1200",
+  "background_color": "#FFFFFF",
+  "apply_frame": "once",
+  "frame": "private/images/frames/1+3-dyd2026-frame.png",
+  "text_custom_style": false,
+  "text_disabled": true,
+  "layout": [
+    ["196", "173", "644", "462", "0"],
+    ["157", "734", "422", "302", "0"],
+    ["685", "731", "425", "306", "0"],
+    ["1214", "731", "424", "306", "0"]
+  ]
+}

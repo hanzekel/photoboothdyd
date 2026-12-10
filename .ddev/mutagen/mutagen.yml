@@ -1,0 +1,38 @@
+# Custom local Mutagen config (gitignored via .ddev/.gitignore)
+# Excludes ~22k dev-only files in /tools and /node_modules while keeping
+# all 8 runtime browser packages so PHP runs at native Linux speed AND ddev start stays fast.
+sync:
+  defaults:
+    mode: "two-way-resolved"
+    stageMode: "neighboring"
+    ignore:
+      paths:
+        - "/.git"
+        - "/.tarballs"
+        - "/.ddev/db_snapshots"
+        - "/.ddev/.importdb*"
+        - "/.ddev/.snapshot*"
+        - ".DS_Store"
+        - ".idea"
+        - "/uploads"
+        - "/tools"
+        - "/docs"
+        - "/faq"
+        - "/tests"
+        - "/vendor/Seriously/examples"
+        - "/vendor/Seriously/test"
+        - "/node_modules/*"
+        - "!/node_modules/@fortawesome"
+        - "/node_modules/@fortawesome/fontawesome-free/svgs"
+        - "/node_modules/@fortawesome/fontawesome-free/svgs-full"
+        - "/node_modules/@fortawesome/fontawesome-free/sprites"
+        - "/node_modules/@fortawesome/fontawesome-free/sprites-full"
+        - "!/node_modules/github-markdown-css"
+        - "!/node_modules/jquery"
+        - "!/node_modules/marvinj"
+        - "!/node_modules/material-icons"
+        - "!/node_modules/normalize.css"
+        - "!/node_modules/photoswipe"
+        - "!/node_modules/socket.io-client"
+    symlink:
+      mode: "portable"
